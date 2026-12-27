@@ -1,0 +1,15 @@
+This test suite covers functional testing of the Demo Web Shop e-commerce application using Selenium WebDriver, Java, TestNG, and Maven.
+
+The test cases verify the main application features, including User Registration, Login, Password Recovery, and Product Search.
+
+Testing includes positive and negative scenarios, input validation, error messages, boundary conditions, and expected application behavior.
+
+All test cases were executed against the actual application, and the execution results are documented in the test reports.
+
+**Test Execution Summary:**
+- Total Test Cases: 53
+- Passed: 53
+- Failed: 0
+- Skipped: 0
+
+**Automation Framework:** Selenium WebDriver + Java + TestNG + Maven.
