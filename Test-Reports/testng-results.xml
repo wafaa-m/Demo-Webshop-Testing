@@ -1,0 +1,661 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="53" passed="53" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-26T22:07:54 EET" name="Surefire suite" finished-at="2026-12-26T22:17:23 EET" duration-ms="568998">
+    <groups>
+    </groups>
+    <test started-at="2026-12-26T22:07:54 EET" name="Surefire test" finished-at="2026-12-26T22:17:23 EET" duration-ms="568998">
+      <class name="RegistrationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:11:50 EET" name="setUp" finished-at="2026-12-26T22:11:59 EET" duration-ms="8315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegisterUsingAPasswordContainingLetters()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:11:59 EET" name="RegisterUsingAPasswordContainingLetters" finished-at="2026-12-26T22:12:03 EET" duration-ms="4143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterUsingAPasswordContainingLetters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:12:03 EET" name="tearDown" finished-at="2026-12-26T22:12:04 EET" duration-ms="1099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:12:04 EET" name="setUp" finished-at="2026-12-26T22:12:13 EET" duration-ms="8664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegisterUsingAPasswordContainingSpecialCharacters()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:12:13 EET" name="RegisterUsingAPasswordContainingSpecialCharacters" finished-at="2026-12-26T22:12:15 EET" duration-ms="2446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterUsingAPasswordContainingSpecialCharacters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:12:15 EET" name="tearDown" finished-at="2026-12-26T22:12:16 EET" duration-ms="388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:12:16 EET" name="setUp" finished-at="2026-12-26T22:12:22 EET" duration-ms="6028" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegisterUsingValidData()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:12:22 EET" name="RegisterUsingValidData" finished-at="2026-12-26T22:12:24 EET" duration-ms="2390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterUsingValidData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:12:24 EET" name="tearDown" finished-at="2026-12-26T22:12:24 EET" duration-ms="390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:12:24 EET" name="setUp" finished-at="2026-12-26T22:12:31 EET" duration-ms="6255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegisterWithoutSelectingGender()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:12:31 EET" name="RegisterWithoutSelectingGender" finished-at="2026-12-26T22:12:34 EET" duration-ms="3491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterWithoutSelectingGender -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest@481a996b]" started-at="2026-12-26T22:12:34 EET" name="tearDown" finished-at="2026-12-26T22:12:35 EET" duration-ms="917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- RegistrationTest -->
+      <class name="SearchBar">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:14:38 EET" name="setUp" finished-at="2026-12-26T22:14:48 EET" duration-ms="10057" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchForANonExistingProduct()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:14:48 EET" name="SearchForANonExistingProduct" finished-at="2026-12-26T22:14:50 EET" duration-ms="1633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchForANonExistingProduct -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:14:50 EET" name="tearDown" finished-at="2026-12-26T22:14:52 EET" duration-ms="2237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:14:52 EET" name="setUp" finished-at="2026-12-26T22:15:01 EET" duration-ms="8855" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingDifferentLetterCases()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:01 EET" name="SearchUsingDifferentLetterCases" finished-at="2026-12-26T22:15:03 EET" duration-ms="1730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingDifferentLetterCases -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:03 EET" name="tearDown" finished-at="2026-12-26T22:15:03 EET" duration-ms="629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:03 EET" name="setUp" finished-at="2026-12-26T22:15:11 EET" duration-ms="7351" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingEnterKey()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:11 EET" name="SearchUsingEnterKey" finished-at="2026-12-26T22:15:12 EET" duration-ms="1334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingEnterKey -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:12 EET" name="tearDown" finished-at="2026-12-26T22:15:12 EET" duration-ms="366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:12 EET" name="setUp" finished-at="2026-12-26T22:15:18 EET" duration-ms="6080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingFullProductName()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:18 EET" name="SearchUsingFullProductName" finished-at="2026-12-26T22:15:20 EET" duration-ms="1208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingFullProductName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:20 EET" name="tearDown" finished-at="2026-12-26T22:15:20 EET" duration-ms="371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:20 EET" name="setUp" finished-at="2026-12-26T22:15:27 EET" duration-ms="7274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingLeadingAndTrailingSpaces()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:27 EET" name="SearchUsingLeadingAndTrailingSpaces" finished-at="2026-12-26T22:15:29 EET" duration-ms="1798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingLeadingAndTrailingSpaces -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:29 EET" name="tearDown" finished-at="2026-12-26T22:15:30 EET" duration-ms="868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:30 EET" name="setUp" finished-at="2026-12-26T22:15:36 EET" duration-ms="6090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingLeadingSpaces()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:36 EET" name="SearchUsingLeadingSpaces" finished-at="2026-12-26T22:15:37 EET" duration-ms="1205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingLeadingSpaces -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:37 EET" name="tearDown" finished-at="2026-12-26T22:15:38 EET" duration-ms="351" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:38 EET" name="setUp" finished-at="2026-12-26T22:15:43 EET" duration-ms="5837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingNumbers()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:43 EET" name="SearchUsingNumbers" finished-at="2026-12-26T22:15:45 EET" duration-ms="1471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingNumbers -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:45 EET" name="tearDown" finished-at="2026-12-26T22:15:45 EET" duration-ms="342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:45 EET" name="setUp" finished-at="2026-12-26T22:15:51 EET" duration-ms="5685" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingPartialProductName()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:51 EET" name="SearchUsingPartialProductName" finished-at="2026-12-26T22:15:52 EET" duration-ms="1205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingPartialProductName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:52 EET" name="tearDown" finished-at="2026-12-26T22:15:53 EET" duration-ms="425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:53 EET" name="setUp" finished-at="2026-12-26T22:15:59 EET" duration-ms="6580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingSpacesOnly()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:15:59 EET" name="SearchUsingSpacesOnly" finished-at="2026-12-26T22:16:00 EET" duration-ms="1314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingSpacesOnly -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:00 EET" name="tearDown" finished-at="2026-12-26T22:16:03 EET" duration-ms="2362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:03 EET" name="setUp" finished-at="2026-12-26T22:16:11 EET" duration-ms="7971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingSpecialCharacters()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:11 EET" name="SearchUsingSpecialCharacters" finished-at="2026-12-26T22:16:12 EET" duration-ms="1259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingSpecialCharacters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:12 EET" name="tearDown" finished-at="2026-12-26T22:16:12 EET" duration-ms="338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:12 EET" name="setUp" finished-at="2026-12-26T22:16:18 EET" duration-ms="5816" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingThreeCharacters()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:18 EET" name="SearchUsingThreeCharacters" finished-at="2026-12-26T22:16:20 EET" duration-ms="1324" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingThreeCharacters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:20 EET" name="tearDown" finished-at="2026-12-26T22:16:20 EET" duration-ms="347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:20 EET" name="setUp" finished-at="2026-12-26T22:16:28 EET" duration-ms="8030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingTrailingSpaces()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:28 EET" name="SearchUsingTrailingSpaces" finished-at="2026-12-26T22:16:29 EET" duration-ms="1233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingTrailingSpaces -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:29 EET" name="tearDown" finished-at="2026-12-26T22:16:30 EET" duration-ms="579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:30 EET" name="setUp" finished-at="2026-12-26T22:16:37 EET" duration-ms="6824" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchUsingTwoCharacters()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:37 EET" name="SearchUsingTwoCharacters" finished-at="2026-12-26T22:16:38 EET" duration-ms="1083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchUsingTwoCharacters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:38 EET" name="tearDown" finished-at="2026-12-26T22:16:38 EET" duration-ms="592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:38 EET" name="setUp" finished-at="2026-12-26T22:16:46 EET" duration-ms="7292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchWithEmptyField()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:46 EET" name="SearchWithEmptyField" finished-at="2026-12-26T22:16:46 EET" duration-ms="290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchWithEmptyField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:46 EET" name="tearDown" finished-at="2026-12-26T22:16:46 EET" duration-ms="375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:46 EET" name="setUp" finished-at="2026-12-26T22:16:56 EET" duration-ms="9338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="VerifySearchReturnsAllMatchingProducts()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:56 EET" name="VerifySearchReturnsAllMatchingProducts" finished-at="2026-12-26T22:16:58 EET" duration-ms="2019" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifySearchReturnsAllMatchingProducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SearchBar@7ed7259e]" started-at="2026-12-26T22:16:58 EET" name="tearDown" finished-at="2026-12-26T22:16:58 EET" duration-ms="381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- SearchBar -->
+      <class name="LoginPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginPageTest@1cbbffcd]" started-at="2026-12-26T22:09:06 EET" name="setUp" finished-at="2026-12-26T22:09:16 EET" duration-ms="9494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="VerifyForgotPasswordButton()[pri:0, instance:LoginPageTest@1cbbffcd]" started-at="2026-12-26T22:09:16 EET" name="VerifyForgotPasswordButton" finished-at="2026-12-26T22:09:17 EET" duration-ms="1742" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyForgotPasswordButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginPageTest@1cbbffcd]" started-at="2026-12-26T22:09:17 EET" name="tearDown" finished-at="2026-12-26T22:09:18 EET" duration-ms="930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginPageTest@1cbbffcd]" started-at="2026-12-26T22:09:18 EET" name="setUp" finished-at="2026-12-26T22:09:27 EET" duration-ms="9053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="VerifyNewCustomerRegisterButton()[pri:0, instance:LoginPageTest@1cbbffcd]" started-at="2026-12-26T22:09:27 EET" name="VerifyNewCustomerRegisterButton" finished-at="2026-12-26T22:09:28 EET" duration-ms="618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyNewCustomerRegisterButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginPageTest@1cbbffcd]" started-at="2026-12-26T22:09:28 EET" name="tearDown" finished-at="2026-12-26T22:09:28 EET" duration-ms="405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginPageTest@1cbbffcd]" started-at="2026-12-26T22:09:28 EET" name="setUp" finished-at="2026-12-26T22:09:35 EET" duration-ms="6497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="VerifyRegisterButtoninToolbar()[pri:0, instance:LoginPageTest@1cbbffcd]" started-at="2026-12-26T22:09:35 EET" name="VerifyRegisterButtoninToolbar" finished-at="2026-12-26T22:09:36 EET" duration-ms="631" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyRegisterButtoninToolbar -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginPageTest@1cbbffcd]" started-at="2026-12-26T22:09:36 EET" name="tearDown" finished-at="2026-12-26T22:09:36 EET" duration-ms="357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- LoginPageTest -->
+      <class name="RegistrationTest02">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:12:35 EET" name="setUp" finished-at="2026-12-26T22:12:42 EET" duration-ms="6920" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RealTimeValidationOfInvalidEmailFormat()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:12:42 EET" name="RealTimeValidationOfInvalidEmailFormat" finished-at="2026-12-26T22:12:43 EET" duration-ms="1352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RealTimeValidationOfInvalidEmailFormat -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:12:43 EET" name="tearDown" finished-at="2026-12-26T22:12:47 EET" duration-ms="3382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:12:47 EET" name="setUp" finished-at="2026-12-26T22:12:53 EET" duration-ms="6511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegistrationUsingAShortPassword()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:12:53 EET" name="RegistrationUsingAShortPassword" finished-at="2026-12-26T22:12:55 EET" duration-ms="1459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationUsingAShortPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:12:55 EET" name="tearDown" finished-at="2026-12-26T22:12:58 EET" duration-ms="3328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:12:58 EET" name="setUp" finished-at="2026-12-26T22:13:05 EET" duration-ms="7472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegistrationUsingAnAlreadyRegisteredEmail()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:05 EET" name="RegistrationUsingAnAlreadyRegisteredEmail" finished-at="2026-12-26T22:13:11 EET" duration-ms="5373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationUsingAnAlreadyRegisteredEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:11 EET" name="tearDown" finished-at="2026-12-26T22:13:14 EET" duration-ms="3338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:14 EET" name="setUp" finished-at="2026-12-26T22:13:20 EET" duration-ms="5732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegistrationWithAllFieldsEmpty()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:20 EET" name="RegistrationWithAllFieldsEmpty" finished-at="2026-12-26T22:13:21 EET" duration-ms="979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationWithAllFieldsEmpty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:21 EET" name="tearDown" finished-at="2026-12-26T22:13:24 EET" duration-ms="3350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:24 EET" name="setUp" finished-at="2026-12-26T22:13:30 EET" duration-ms="5514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegistrationWithEmptyConfirmPassword()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:30 EET" name="RegistrationWithEmptyConfirmPassword" finished-at="2026-12-26T22:13:31 EET" duration-ms="1305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationWithEmptyConfirmPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:31 EET" name="tearDown" finished-at="2026-12-26T22:13:34 EET" duration-ms="3359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:34 EET" name="setUp" finished-at="2026-12-26T22:13:40 EET" duration-ms="5731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegistrationWithEmptyEmail()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:40 EET" name="RegistrationWithEmptyEmail" finished-at="2026-12-26T22:13:41 EET" duration-ms="1350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationWithEmptyEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:41 EET" name="tearDown" finished-at="2026-12-26T22:13:45 EET" duration-ms="3368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:45 EET" name="setUp" finished-at="2026-12-26T22:13:50 EET" duration-ms="5635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegistrationWithEmptyFirstName()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:50 EET" name="RegistrationWithEmptyFirstName" finished-at="2026-12-26T22:13:52 EET" duration-ms="1519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationWithEmptyFirstName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:52 EET" name="tearDown" finished-at="2026-12-26T22:13:57 EET" duration-ms="4958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:13:57 EET" name="setUp" finished-at="2026-12-26T22:14:04 EET" duration-ms="6621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegistrationWithEmptyLastName()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:14:04 EET" name="RegistrationWithEmptyLastName" finished-at="2026-12-26T22:14:05 EET" duration-ms="1297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationWithEmptyLastName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:14:05 EET" name="tearDown" finished-at="2026-12-26T22:14:10 EET" duration-ms="4981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:14:10 EET" name="setUp" finished-at="2026-12-26T22:14:20 EET" duration-ms="10204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegistrationWithEmptyPassword()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:14:20 EET" name="RegistrationWithEmptyPassword" finished-at="2026-12-26T22:14:22 EET" duration-ms="2081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationWithEmptyPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:14:22 EET" name="tearDown" finished-at="2026-12-26T22:14:26 EET" duration-ms="3392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:14:26 EET" name="setUp" finished-at="2026-12-26T22:14:32 EET" duration-ms="6339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegistrationWithMismatchedPasswordAndConfirmPassword()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:14:32 EET" name="RegistrationWithMismatchedPasswordAndConfirmPassword" finished-at="2026-12-26T22:14:34 EET" duration-ms="1674" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationWithMismatchedPasswordAndConfirmPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegistrationTest02@3d51f06e]" started-at="2026-12-26T22:14:34 EET" name="tearDown" finished-at="2026-12-26T22:14:38 EET" duration-ms="4608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- RegistrationTest02 -->
+      <class name="LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:09:36 EET" name="setUp" finished-at="2026-12-26T22:09:46 EET" duration-ms="10312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="AccessAccountAfterLogout()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:09:46 EET" name="AccessAccountAfterLogout" finished-at="2026-12-26T22:09:49 EET" duration-ms="3188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AccessAccountAfterLogout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:09:49 EET" name="tearDown" finished-at="2026-12-26T22:09:50 EET" duration-ms="588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:09:50 EET" name="setUp" finished-at="2026-12-26T22:09:57 EET" duration-ms="6802" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginUsingInvalidEmailFormat()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:09:57 EET" name="LoginUsingInvalidEmailFormat" finished-at="2026-12-26T22:09:57 EET" duration-ms="272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginUsingInvalidEmailFormat -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:09:57 EET" name="tearDown" finished-at="2026-12-26T22:09:57 EET" duration-ms="319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:09:57 EET" name="setUp" finished-at="2026-12-26T22:10:11 EET" duration-ms="13683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginUsingMixedCaseEmailAddress()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:11 EET" name="LoginUsingMixedCaseEmailAddress" finished-at="2026-12-26T22:10:12 EET" duration-ms="1232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginUsingMixedCaseEmailAddress -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:12 EET" name="tearDown" finished-at="2026-12-26T22:10:13 EET" duration-ms="296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:13 EET" name="setUp" finished-at="2026-12-26T22:10:19 EET" duration-ms="6641" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginUsingUnregisteredEmail()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:19 EET" name="LoginUsingUnregisteredEmail" finished-at="2026-12-26T22:10:20 EET" duration-ms="844" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginUsingUnregisteredEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:20 EET" name="tearDown" finished-at="2026-12-26T22:10:20 EET" duration-ms="324" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:20 EET" name="setUp" finished-at="2026-12-26T22:10:29 EET" duration-ms="8159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginUsingValidCredentials()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:29 EET" name="LoginUsingValidCredentials" finished-at="2026-12-26T22:10:30 EET" duration-ms="1644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginUsingValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:30 EET" name="tearDown" finished-at="2026-12-26T22:10:31 EET" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:31 EET" name="setUp" finished-at="2026-12-26T22:10:38 EET" duration-ms="7836" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginUsingValidCredentialswithRememberMeSelected()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:38 EET" name="LoginUsingValidCredentialswithRememberMeSelected" finished-at="2026-12-26T22:10:40 EET" duration-ms="1224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginUsingValidCredentialswithRememberMeSelected -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:40 EET" name="tearDown" finished-at="2026-12-26T22:10:40 EET" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:40 EET" name="setUp" finished-at="2026-12-26T22:10:46 EET" duration-ms="5991" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginUsingWrongEmail()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:46 EET" name="LoginUsingWrongEmail" finished-at="2026-12-26T22:10:47 EET" duration-ms="800" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginUsingWrongEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:47 EET" name="tearDown" finished-at="2026-12-26T22:10:47 EET" duration-ms="331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:47 EET" name="setUp" finished-at="2026-12-26T22:10:53 EET" duration-ms="6055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginUsingWrongPassword()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:53 EET" name="LoginUsingWrongPassword" finished-at="2026-12-26T22:10:54 EET" duration-ms="792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginUsingWrongPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:54 EET" name="tearDown" finished-at="2026-12-26T22:10:54 EET" duration-ms="354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:10:54 EET" name="setUp" finished-at="2026-12-26T22:11:01 EET" duration-ms="6684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginwithAllFieldsEmpty()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:01 EET" name="LoginwithAllFieldsEmpty" finished-at="2026-12-26T22:11:02 EET" duration-ms="613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginwithAllFieldsEmpty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:02 EET" name="tearDown" finished-at="2026-12-26T22:11:02 EET" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:02 EET" name="setUp" finished-at="2026-12-26T22:11:08 EET" duration-ms="6286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginwithEmptyEmailField()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:08 EET" name="LoginwithEmptyEmailField" finished-at="2026-12-26T22:11:09 EET" duration-ms="729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginwithEmptyEmailField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:09 EET" name="tearDown" finished-at="2026-12-26T22:11:09 EET" duration-ms="365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:09 EET" name="setUp" finished-at="2026-12-26T22:11:16 EET" duration-ms="6816" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginwithEmptyPasswordField()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:16 EET" name="LoginwithEmptyPasswordField" finished-at="2026-12-26T22:11:17 EET" duration-ms="725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginwithEmptyPasswordField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:17 EET" name="tearDown" finished-at="2026-12-26T22:11:17 EET" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:17 EET" name="setUp" finished-at="2026-12-26T22:11:24 EET" duration-ms="6345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginwithLowercasePassword()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:24 EET" name="LoginwithLowercasePassword" finished-at="2026-12-26T22:11:24 EET" duration-ms="862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginwithLowercasePassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:24 EET" name="tearDown" finished-at="2026-12-26T22:11:25 EET" duration-ms="338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:25 EET" name="setUp" finished-at="2026-12-26T22:11:31 EET" duration-ms="6357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginwithUppercasePassword()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:31 EET" name="LoginwithUppercasePassword" finished-at="2026-12-26T22:11:32 EET" duration-ms="1244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginwithUppercasePassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:32 EET" name="tearDown" finished-at="2026-12-26T22:11:33 EET" duration-ms="360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:33 EET" name="setUp" finished-at="2026-12-26T22:11:40 EET" duration-ms="7171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LogoutSuccessfully()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:40 EET" name="LogoutSuccessfully" finished-at="2026-12-26T22:11:42 EET" duration-ms="2223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LogoutSuccessfully -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:42 EET" name="tearDown" finished-at="2026-12-26T22:11:42 EET" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:42 EET" name="setUp" finished-at="2026-12-26T22:11:50 EET" duration-ms="7031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="NavigatetoForgotPasswordfromLoginPage()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:50 EET" name="NavigatetoForgotPasswordfromLoginPage" finished-at="2026-12-26T22:11:50 EET" duration-ms="589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- NavigatetoForgotPasswordfromLoginPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@27ce24aa]" started-at="2026-12-26T22:11:50 EET" name="tearDown" finished-at="2026-12-26T22:11:50 EET" duration-ms="361" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- LoginTest -->
+      <class name="ForgetPassword">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:07:54 EET" name="setUp" finished-at="2026-12-26T22:08:11 EET" duration-ms="17529" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="PasswordRecoveryUsingEmailwithSpaces()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:11 EET" name="PasswordRecoveryUsingEmailwithSpaces" finished-at="2026-12-26T22:08:12 EET" duration-ms="1008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PasswordRecoveryUsingEmailwithSpaces -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:12 EET" name="tearDown" finished-at="2026-12-26T22:08:13 EET" duration-ms="1117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:13 EET" name="setUp" finished-at="2026-12-26T22:08:23 EET" duration-ms="9172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="PasswordRecoveryUsingInvalidEmailFormat()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:23 EET" name="PasswordRecoveryUsingInvalidEmailFormat" finished-at="2026-12-26T22:08:23 EET" duration-ms="293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PasswordRecoveryUsingInvalidEmailFormat -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:23 EET" name="tearDown" finished-at="2026-12-26T22:08:23 EET" duration-ms="395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:23 EET" name="setUp" finished-at="2026-12-26T22:08:31 EET" duration-ms="8259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="PasswordRecoveryUsingRegisteredEmail()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:31 EET" name="PasswordRecoveryUsingRegisteredEmail" finished-at="2026-12-26T22:08:34 EET" duration-ms="2442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PasswordRecoveryUsingRegisteredEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:34 EET" name="tearDown" finished-at="2026-12-26T22:08:34 EET" duration-ms="304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:34 EET" name="setUp" finished-at="2026-12-26T22:08:50 EET" duration-ms="15487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="PasswordRecoveryUsingUnregisteredEmail()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:50 EET" name="PasswordRecoveryUsingUnregisteredEmail" finished-at="2026-12-26T22:08:50 EET" duration-ms="788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PasswordRecoveryUsingUnregisteredEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:50 EET" name="tearDown" finished-at="2026-12-26T22:08:51 EET" duration-ms="281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:08:51 EET" name="setUp" finished-at="2026-12-26T22:09:06 EET" duration-ms="15013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="PasswordRecoverywithEmptyEmailField()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:09:06 EET" name="PasswordRecoverywithEmptyEmailField" finished-at="2026-12-26T22:09:06 EET" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PasswordRecoverywithEmptyEmailField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:ForgetPassword@4b5d6a01]" started-at="2026-12-26T22:09:06 EET" name="tearDown" finished-at="2026-12-26T22:09:06 EET" duration-ms="293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- ForgetPassword -->
+      <class name="TestRememberMePersistence">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestRememberMePersistence@28eaa59a]" started-at="2026-12-26T22:16:58 EET" name="setUp" finished-at="2026-12-26T22:17:04 EET" duration-ms="6429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="VerifyRememberMePersistenceAfterBrowserRestart()[pri:0, instance:TestRememberMePersistence@28eaa59a]" started-at="2026-12-26T22:17:04 EET" name="VerifyRememberMePersistenceAfterBrowserRestart" finished-at="2026-12-26T22:17:18 EET" duration-ms="13597" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyRememberMePersistenceAfterBrowserRestart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestRememberMePersistence@28eaa59a]" started-at="2026-12-26T22:17:18 EET" name="tearDown" finished-at="2026-12-26T22:17:23 EET" duration-ms="4588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestRememberMePersistence -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
