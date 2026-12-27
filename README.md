@@ -56,6 +56,21 @@ Demo-Webshop-Testing
 ## Project Status
 **Work in Progress** – This project is currently under development. More test cases and automation scenarios will be added as the project progresses.
 
+### Current Testing Status
+
+- Total Test Cases Executed: 53
+- Passed: 53
+- Failed: 0
+- Skipped: 0
+
+### Covered Modules
+- Registration
+- Login
+- Password Recovery
+- Product Search
+
+Additional modules and test scenarios are planned.
+
 ## How to Run the Project
 
 1. Clone the repository.
